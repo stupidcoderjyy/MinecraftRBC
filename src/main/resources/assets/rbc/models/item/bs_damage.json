@@ -1,0 +1,31 @@
+{
+  "parent": "item/generated",
+  "textures":
+  {
+    "layer0": "rbc:items/bs_damage_1"
+  },
+  "overrides":
+  [
+    {
+      "predicate":
+      {
+        "rbc:level": 2
+      },
+      "model": "rbc:item/bs_damage_2"
+    },
+    {
+      "predicate":
+      {
+        "rbc:level": 3
+      },
+      "model": "rbc:item/bs_damage_3"
+    },
+    {
+      "predicate":
+      {
+        "rbc:level": 4
+      },
+      "model": "rbc:item/bs_boost_attack_speed"
+    }
+  ]
+}

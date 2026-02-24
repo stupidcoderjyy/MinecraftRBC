@@ -1,0 +1,18 @@
+{
+	"forge_marker": 1,
+	"defaults": {
+		"model": "rbc:wooden_storage_box",
+		"textures": {
+			"primary": "blocks/log_oak",
+			"secondary": "blocks/planks_oak"
+		}
+	},
+	"variants": {
+		"inventory": {
+			"model": "rbc:wooden_storage_box"
+		},
+		"normal": {
+			"model": "rbc:wooden_storage_box"
+		}
+	}
+}

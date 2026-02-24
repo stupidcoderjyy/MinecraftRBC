@@ -1,0 +1,13 @@
+//items
+item.debug_info.name=Game Info teller
+
+//blocks
+tile.console.name=Game Console
+tile.wooden_storage_box.name=wooden storage box
+tile.iron_storage_box.name=iron storage box
+tile.golden_storage_box.name=golden storage box
+tile.diamond_storage_box.name=diamond storage box
+tile.ultimate_storage_box.name=ultimate storage box
+
+//tabs
+itemGroup.random_block_challenge=Random Block Challenge

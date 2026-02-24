@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+
+  "pattern":
+  [
+    "X X",
+    " Z ",
+    "X X"
+  ],
+
+  "key":
+  {
+    "X":
+    {
+      "item": "minecraft:gold_ingot"
+    },
+    "Z":
+    {
+      "item": "rbc:iron_storage_box"
+    }
+  },
+
+  "result":
+  {
+    "item": "rbc:golden_storage_box",
+    "count": 1
+  }
+}

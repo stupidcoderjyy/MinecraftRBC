@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+
+  "pattern":
+  [
+    "X X",
+    " Z ",
+    "X X"
+  ],
+
+  "key":
+  {
+    "X":
+    {
+      "item": "minecraft:diamond"
+    },
+    "Z":
+    {
+      "item": "rbc:golden_storage_box"
+    }
+  },
+
+  "result":
+  {
+    "item": "rbc:diamond_storage_box",
+    "count": 1
+  }
+}

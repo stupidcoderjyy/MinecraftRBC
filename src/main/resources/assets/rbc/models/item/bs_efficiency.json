@@ -1,0 +1,31 @@
+{
+  "parent": "item/generated",
+  "textures":
+  {
+    "layer0": "rbc:items/efficiency/1"
+  },
+  "overrides":
+  [
+    {
+      "predicate":
+      {
+        "rbc:level": 2
+      },
+      "model": "rbc:item/efficiency/2"
+    },
+    {
+      "predicate":
+      {
+        "rbc:level": 3
+      },
+      "model": "rbc:item/efficiency/3"
+    },
+    {
+      "predicate":
+      {
+        "rbc:level": 4
+      },
+      "model": "rbc:item/efficiency/4"
+    }
+  ]
+}

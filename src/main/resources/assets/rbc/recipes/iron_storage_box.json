@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+
+  "pattern":
+  [
+    "XYX",
+    "YZY",
+    "XYX"
+  ],
+
+  "key":
+  {
+    "X":
+    {
+      "item": "minecraft:iron_ingot"
+    },
+    "Y":
+    {
+      "item": "minecraft:iron_bars"
+    },
+    "Z":
+    {
+      "item": "rbc:wooden_storage_box"
+    }
+  },
+
+  "result":
+  {
+    "item": "rbc:iron_storage_box",
+    "count": 1
+  }
+}

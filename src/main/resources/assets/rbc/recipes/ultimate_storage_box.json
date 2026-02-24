@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+
+  "pattern":
+  [
+    "XYX",
+    "YZY",
+    "XYX"
+  ],
+
+  "key":
+  {
+    "X":
+    {
+      "item": "minecraft:obsidian"
+    },
+    "Z":
+    {
+      "item": "rbc:diamond_storage_box"
+    },
+    "Y":
+    {
+      "item": "minecraft:dye",
+      "data": 4
+    }
+  },
+
+  "result":
+  {
+    "item": "rbc:ultimate_storage_box",
+    "count": 1
+  }
+}

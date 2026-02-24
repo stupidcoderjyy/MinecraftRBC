@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+
+  "pattern":
+  [
+    "YZ",
+    "XX"
+  ],
+
+  "key":
+  {
+    "X":
+    {
+      "item": "minecraft:iron_ingot"
+    },
+    "Y":
+    {
+      "item": "minecraft:redstone"
+    },
+    "Z":
+    {
+      "item": "minecraft:quartz"
+    }
+  },
+
+  "result":
+  {
+    "item": "rbc:id_card",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+[
+{
+  "modid": "rbc",
+  "name": "Random Block Challenge",
+  "description": "random block challenge",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["J Y Y"],
+  "credits": "The Forge and FML guys, for making this example",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}
+]

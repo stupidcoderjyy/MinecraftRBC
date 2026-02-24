@@ -1,0 +1,5 @@
+{
+    "pre_tr":{ "category": "master",  "sounds": [{ "name": "rbc:pre_tr", "stream":  true }]},
+    "pre_the_secret_of_sand":{ "category": "master",  "sounds": [{ "name": "rbc:pre_the_secret_of_sand", "stream":  true }]},
+    "pre_c418":{ "category": "master",  "sounds": [{ "name": "rbc:pre_c418", "stream":  true }]}
+}

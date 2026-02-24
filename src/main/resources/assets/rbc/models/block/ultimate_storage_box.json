@@ -1,0 +1,204 @@
+{
+    "__comment": "Model generated using MrCrayfish's Model Creator (https://mrcrayfish.com/tools?id=mc)",
+    "textures": {
+        "particle": "minecraft:blocks/anvil_base",
+        "obsidian": "minecraft:blocks/obsidian",
+        "netherite_block": "rbc:blocks/nether_block",
+        "anvil_base": "minecraft:blocks/anvil_base"
+    },
+    "display": {
+        "gui": {
+            "rotation": [ 30, 45, 0 ],
+            "translation": [ 0, 0, 0 ],
+            "scale": [ 0.625, 0.625, 0.625 ]
+        },
+        "ground": {
+            "rotation": [ 0, 0, 0 ],
+            "translation": [ 0, 3, 0 ],
+            "scale": [ 0.25, 0.25, 0.25 ]
+        },
+        "fixed": {
+            "rotation": [ 0, 180, 0 ],
+            "translation": [ 0, 0, 0 ],
+            "scale": [ 1, 1, 1 ]
+        },
+        "head": {
+            "rotation": [ 0, 180, 0 ],
+            "translation": [ 0, 0, 0 ],
+            "scale": [ 1, 1, 1 ]
+        },
+        "firstperson_righthand": {
+            "rotation": [ 0, 315, 0 ],
+            "translation": [ 0, 2.5, 0 ],
+            "scale": [ 0.4, 0.4, 0.4 ]
+        },
+        "thirdperson_righthand": {
+            "rotation": [ 75, 315, 0 ],
+            "translation": [ 0, 2.5, 0 ],
+            "scale": [ 0.375, 0.375, 0.375 ]
+        }
+    },
+    "elements": [
+        {
+            "name": "botton",
+            "from": [ 2, 11, 2 ], 
+            "to": [ 14, 12, 14 ], 
+            "faces": {
+                "north": { "texture": "#netherite_block", "uv": [ 0, 0, 12, 1 ] },
+                "east": { "texture": "#anvil_base", "uv": [ 0, 0, 12, 1 ] },
+                "south": { "texture": "#anvil_base", "uv": [ 0, 0, 12, 1 ] },
+                "west": { "texture": "#anvil_base", "uv": [ 0, 0, 12, 1 ] },
+                "up": { "texture": "#netherite_block", "uv": [ 0, 0, 16, 16 ] },
+                "down": { "texture": "#anvil_base", "uv": [ 0, 0, 12, 12 ] }
+            }
+        },
+        {
+            "name": "right_2",
+            "from": [ 13, 1, 2 ], 
+            "to": [ 14, 11, 3 ], 
+            "faces": {
+                "north": { "texture": "#anvil_base", "uv": [ 0, 0, 1, 10 ] },
+                "east": { "texture": "#anvil_base", "uv": [ 0, 0, 1, 10 ] },
+                "south": { "texture": "#anvil_base", "uv": [ 2, 0, 5, 10 ] },
+                "west": { "texture": "#anvil_base", "uv": [ 0, 0, 1, 10 ] }
+            }
+        },
+        {
+            "name": "left-1",
+            "from": [ 2, 1, 13 ], 
+            "to": [ 3, 11, 14 ], 
+            "faces": {
+                "north": { "texture": "#anvil_base", "uv": [ 0, 0, 1, 10 ] },
+                "east": { "texture": "#anvil_base", "uv": [ 0, 0, 1, 10 ] },
+                "south": { "texture": "#anvil_base", "uv": [ 2, 0, 5, 10 ] },
+                "west": { "texture": "#anvil_base", "uv": [ 0, 0, 1, 10 ] }
+            }
+        },
+        {
+            "name": "left_2",
+            "from": [ 2, 1, 2 ], 
+            "to": [ 3, 11, 3 ], 
+            "faces": {
+                "north": { "texture": "#anvil_base", "uv": [ 0, 0, 1, 10 ] },
+                "east": { "texture": "#anvil_base", "uv": [ 0, 0, 1, 10 ] },
+                "south": { "texture": "#anvil_base", "uv": [ 2, 0, 5, 10 ] },
+                "west": { "texture": "#anvil_base", "uv": [ 0, 0, 1, 10 ] }
+            }
+        },
+        {
+            "name": "right_1",
+            "from": [ 13, 1, 13 ], 
+            "to": [ 14, 11, 14 ], 
+            "faces": {
+                "north": { "texture": "#anvil_base", "uv": [ 0, 0, 1, 10 ] },
+                "east": { "texture": "#anvil_base", "uv": [ 0, 0, 1, 10 ] },
+                "south": { "texture": "#anvil_base", "uv": [ 2, 0, 5, 10 ] },
+                "west": { "texture": "#anvil_base", "uv": [ 0, 0, 1, 10 ] }
+            }
+        },
+        {
+            "name": "inside",
+            "from": [ 3, 1, 3 ], 
+            "to": [ 13, 11, 13 ], 
+            "faces": {
+                "north": { "texture": "#netherite_block", "uv": [ 0, 0, 16, 16 ] },
+                "east": { "texture": "#netherite_block", "uv": [ 0, 0, 16, 16 ] },
+                "south": { "texture": "#netherite_block", "uv": [ 0, 0, 16, 16 ] },
+                "west": { "texture": "#netherite_block", "uv": [ 0, 0, 16, 16 ] }
+            }
+        },
+        {
+            "name": "top",
+            "from": [ 2, 0, 2 ], 
+            "to": [ 14, 1, 14 ], 
+            "faces": {
+                "north": { "texture": "#anvil_base", "uv": [ 0, 0, 12, 1 ] },
+                "east": { "texture": "#anvil_base", "uv": [ 0, 0, 12, 1 ] },
+                "south": { "texture": "#anvil_base", "uv": [ 0, 0, 12, 1 ] },
+                "west": { "texture": "#anvil_base", "uv": [ 0, 0, 12, 1 ] },
+                "up": { "texture": "#anvil_base", "uv": [ 0, 0, 12, 12 ] },
+                "down": { "texture": "#anvil_base", "uv": [ 0, 0, 12, 12 ] }
+            }
+        },
+        {
+            "name": "in_a",
+            "from": [ 3, 7, 2 ], 
+            "to": [ 13, 8, 3 ], 
+            "faces": {
+                "north": { "texture": "#obsidian", "uv": [ 0, 0, 10, 1 ] },
+                "up": { "texture": "#obsidian", "uv": [ 0, 0, 10, 1 ] },
+                "down": { "texture": "#obsidian", "uv": [ 0, 0, 10, 1 ] }
+            }
+        },
+        {
+            "name": "in_b",
+            "from": [ 3, 4, 13 ], 
+            "to": [ 13, 5, 14 ], 
+            "faces": {
+                "south": { "texture": "#obsidian", "uv": [ 0, 0, 10, 1 ] },
+                "up": { "texture": "#obsidian", "uv": [ 0, 0, 10, 1 ] },
+                "down": { "texture": "#obsidian", "uv": [ 0, 0, 10, 1 ] }
+            }
+        },
+        {
+            "name": "in_c",
+            "from": [ 3, 7, 13 ], 
+            "to": [ 13, 8, 14 ], 
+            "faces": {
+                "south": { "texture": "#obsidian", "uv": [ 0, 0, 10, 1 ] },
+                "up": { "texture": "#obsidian", "uv": [ 0, 0, 10, 1 ] },
+                "down": { "texture": "#obsidian", "uv": [ 0, 0, 10, 1 ] }
+            }
+        },
+        {
+            "name": "in_d",
+            "from": [ 3, 4, 2 ], 
+            "to": [ 13, 5, 3 ], 
+            "faces": {
+                "north": { "texture": "#obsidian", "uv": [ 0, 0, 10, 1 ] },
+                "up": { "texture": "#obsidian", "uv": [ 0, 0, 10, 1 ] },
+                "down": { "texture": "#obsidian", "uv": [ 0, 0, 10, 1 ] }
+            }
+        },
+        {
+            "name": "in_f",
+            "from": [ 2, 7, 3 ], 
+            "to": [ 3, 8, 13 ], 
+            "faces": {
+                "west": { "texture": "#obsidian", "uv": [ 0, 0, 10, 1 ] },
+                "up": { "texture": "#obsidian", "uv": [ 0, 0, 1, 10 ] },
+                "down": { "texture": "#obsidian", "uv": [ 0, 0, 3, 10 ] }
+            }
+        },
+        {
+            "name": "in_e",
+            "from": [ 13, 4, 3 ], 
+            "to": [ 14, 5, 13 ], 
+            "faces": {
+                "east": { "texture": "#obsidian", "uv": [ 0, 0, 10, 1 ] },
+                "up": { "texture": "#obsidian", "uv": [ 0, 0, 1, 10 ] },
+                "down": { "texture": "#obsidian", "uv": [ 0, 0, 3, 10 ] }
+            }
+        },
+        {
+            "name": "in_g",
+            "from": [ 13, 7, 3 ], 
+            "to": [ 14, 8, 13 ], 
+            "faces": {
+                "east": { "texture": "#obsidian", "uv": [ 1, 3, 11, 4 ] },
+                "up": { "texture": "#obsidian", "uv": [ 0, 0, 1, 10 ] },
+                "down": { "texture": "#obsidian", "uv": [ 3, 1, 6, 11 ] }
+            }
+        },
+        {
+            "name": "in_h",
+            "from": [ 2, 4, 3 ], 
+            "to": [ 3, 5, 13 ], 
+            "faces": {
+                "west": { "texture": "#obsidian", "uv": [ 0, 0, 10, 1 ] },
+                "up": { "texture": "#obsidian", "uv": [ 0, 0, 1, 10 ] },
+                "down": { "texture": "#obsidian", "uv": [ 0, 0, 3, 10 ] }
+            }
+        }
+    ]
+}
